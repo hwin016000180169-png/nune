@@ -4,7 +4,12 @@
 
 body { 
     --mainbg: #F1EEE9 ;
+    overflow-x: hidden;
+    font-size: 10px;
 }
+
+.motextbox { display: none;}
+.mobtn { display: none;}
 
 
 
@@ -34,8 +39,8 @@ body {
 
 .sec1 { background: url(../images/main1.png) no-repeat center top; height: 100vh; position: relative; }
 .sec1 .centerbox { max-width: 1600px; }
-.sec1 .centerbox .menu {  box-shadow: 0 0 20px rgba(0,0,0,0.1);
-  display: flex; justify-content: space-between;background: rgba(255, 255, 255, 0.5) ; height: 69px; align-items: center; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); width: 1600px; z-index: 99;}
+.sec1 .centerbox .menu {  box-shadow: 0 0 20px rgba(0,0,0,0.1); 
+  display: flex; justify-content: space-between;background: rgba(255, 255, 255, 0.5) ; height: 69px; align-items: center; position: fixed; top: 20px; left: 50%; transform: translateX(-50%);  width: min(100%, 1600px);  z-index: 99;}
 .sec1 .centerbox .menu h1 { margin-left: 30px;}
 .sec1 .centerbox .menu .gnb { display: flex; margin-right: 30px; gap: 130px; height: 100%;} 
 .sec1 .centerbox .menu .gnb li{ height: 100%; } 
@@ -389,4 +394,120 @@ footer .copy { color: #fff; float: right; font-size: 15px;}
   transform: translateY(-4px);
   box-shadow: 0 12px 24px rgba(0,0,0,.08);
 }
+
+
+
+@media screen  and (max-width: 475px) {
+  .sec1  .centerbox {display: flex; justify-content: center; align-items: center; }
+  .sec1  .centerbox .menu { display: none;}
+  .sec1 .minimenu { width: 20px; height: 20px; left: 0; padding: 0.5rem; display: flex; position: fixed; justify-content: center; align-items: center;} 
+  .sec1 .minimenu img { margin: 0;transform: rotate(-90deg); margin-right: 7px; }
+  .sec1 .minimenu p { font-size: 0;}
+  .momenu { width: 20px; height: 2px; background: #000;  position: absolute; top: 5%; left: 5%;  cursor: pointer;} 
+  .momenu  img { }
+  .momenu::before { content: ""; width: 20px; height: 2px; background: #000; margin-top: 5px; position: absolute;}
+  .momenu::after { content: ""; width: 20px; height: 2px; background: #000000; margin-top: 10px; position: absolute;}
+  
+
+ .sec1 .radiusbtn1 { left: 50%; top: 40%; transform: translate(-50%, -30%);}
+ .sec1 .radiusbtn2 { left: 50%; top: 80%; transform: translate( -50%,-80%) ;}  
+ .motextbox { font-size: 2rem; margin-top: 8rem;  font-family: 'Pretendard'; font-weight: 600; color: #ffffff ;  background: rgba(0, 0, 0, 0.5); border-radius: 10px; display: block;}
+.motextbox p { padding: 1rem;}
+.sec2 .centerbox { display: flex; flex-direction:  column; }
+.sec2 .textbox { margin: 0 auto; padding-top: 3rem; padding-bottom: 1rem;}
+.sec2 .textbox2 { margin: 0 auto;  text-align: center; margin-top: 2rem;} 
+.sec2 .imgbox { height: 50%; margin: 0 auto;}
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  will-change: opacity, transform;
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+.sec3 { height: auto;}
+.sec3 .link0 { }
+.sec3 .link1, .link2, .link3, .link4 { margin: 0 auto; height: 100px; justify-content: center;}
+.sec3 .link1 a, .link2 a, .link3 a, .link4 a { font-size: 20px;}
+
+
+.sec4 { height: auto;}
+.sec4 .centerbox { margin-top: 0;}
+.sec4 .part2  { display: none }
+.sec4 .centerbox .part1 .titlebox { margin: 0 auto; display: flex; flex-direction: column; justify-content: center;}
+.sec4 .part1 { text-align: center;  height: auto; justify-content: center;    }
+.sec4 .centerbox .part1 .titlebox .line { margin: 0 auto;} 
+
+
+
+.sec5 .centerbox {margin-top: 100px; justify-content: center;}
+.sec5 .centerbox .part1 { margin-left: 0;}
+.sec5 .part2 .slidebox { display: none;}
+
+.sec6 .slidebox img { display: none;}
+.sec6 .centerbox  { justify-content: center;}
+.sec6 .centerbox .part1 { margin-left: 0; margin-top: 100px;}
+.sec6 .centerbox .part2  {display: none; }
+
+
+
+
+
+.sec7 .centerbox { display: flex; flex-direction: column; justify-content: center; align-items: center;}
+.sec7 .part1 .textbox { margin-top: 0;}
+.sec7 .part1 .textbox { margin-bottom: 50px;}
+.sec7 .part1 { display: flex; margin-top: 0;}
+  
+
+
+
+.sec8 {}
+.sec8 .centerbox { display: flex; flex-direction: column; justify-content: center; align-items: center;}
+.sec8 .part1 .textbox { margin: 0 auto; text-align: center; margin-top: 50px;}
+.sec8 .part1 .textbox h2 { font-size: 20px; }
+.sec8 .part1 .textbox p { display: none;}
+.sec8 .part1 .line { display: none;}
+.sec8 .part2 { margin: 0 auto; height: auto;}
+.sec8 .part2 .subtext {display: none;}
+.sec8 .part2 .textbox { display: none;}
+.sec8 .part2 .cardbox .profile { margin: 0 auto; margin-top: 30px;}
+.sec8 .part2 { border: none ;}
+.sec8  .profile .mobtn { width: 126px; height: 40px; border-radius: 20px; background: #000; display: flex; justify-content: center; align-items: center; margin: 0 auto; }
+.sec8  .profile .mobtn a{ color: #fff; display: flex; align-items: center;}
+.sec8  .profile .mobtn img { margin-left: 8px;}
+.sec8 .part2 .cardbox .profile .num { margin-bottom: 20px;}
+
+.sec9 .centerbox { position: relative; overflow: hidden;} 
+.sec9 .centerbox .part2 .imgbox {margin-top: 30px;}
+.sec9 .centerbox .part2 .imgbox li:nth-child(2){ display: none; }
+.sec9 .centerbox .part2 .imgbox li:nth-child(3){ display: none; }
+.sec9 .centerbox .part2 .imgbox li:nth-child(4){ display: none; } 
+.sec9 .centerbox .part1 { width: 100%; border: none; height: auto; flex-direction: column; justify-content: center; align-items: center;}
+.sec9 .centerbox .part1 .titlebox h2 { font-size: 20px;}
+.sec9 .centerbox .part1 .titlebox { margin-top: 50px; text-align: center; margin-right: 0; }
+.sec9 .centerbox .part1 .sec9_btn { margin-top: 30px;}
+.sec9  .monumlist { font-size: 20px;font-family: 'Pretendard'; font-weight: 700;; color: #575043; margin: 0 50px; }
+.sec9  .monumlist p {font-size: 20px;}
+.sec9  .monumlist span {  color: #000;}
+.sec9 .numlist {display: none;}
+
+.sec10 {display: none;}
+.yt_wrap {   width: 300px;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 200px; }
+  #visual, .sec1 , .sec2 ,.sec4 , .sec5 , .sec6 , .sec7  ,.sec8 ,.sec9 {height: 80vh;}
+
+footer { height: 200px;}
+footer .fgnb { margin: 0 auto; gap: 10px; text-align: center; word-break: keep-all;  margin-top: 20px;}
+footer .cardgnb {display: none;}
+footer .copy { text-align: center; margin-top: 30px;}
+   
+
+}
+
 
